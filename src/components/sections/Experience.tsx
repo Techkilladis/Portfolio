@@ -77,7 +77,7 @@ export default function Experience() {
         {/* Download CV */}
         <div className="mt-8 flex justify-end">
           <a
-            href="/Suriya_Narayanan_Resume.pdf"
+            href="/Suriya%20Narayanan%27s%20Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 font-mono text-xs text-text-muted

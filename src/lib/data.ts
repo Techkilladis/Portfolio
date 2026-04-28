@@ -76,7 +76,7 @@ export const PROJECTS: Project[] = [
 
 export const CONTACT_LINKS: ContactLink[] = [
   { label: "kobulasuriya@gmail.com", href: "mailto:kobulasuriya@gmail.com", primary: true },
-  { label: "Resume ↗", href: "/Suriya_Narayanan_Resume.pdf" },
+  { label: "Resume ↗", href: "/Suriya%20Narayanan%27s%20Resume.pdf" },
   { label: "GitHub ↗", href: "https://github.com/Techkilladis" },
   { label: "LinkedIn ↗", href: "https://www.linkedin.com/in/suriya-narayanan-087835311" },
   { label: "Phone ↗", href: "tel:+917010408800" },
